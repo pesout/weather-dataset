@@ -1,8 +1,24 @@
 # Daily weather forecast for locations in Czechia and Slovakia
 
-The dataset contains data collected from the [MET Norway API](https://api.met.no/weatherapi/locationforecast/2.0/documentation) via a cron job twice a day (at 7 AM and 2 PM) over the period from December 2021 to December 2025. It covers four locations in the Czechia and one in Slovakia.
+The CSV dataset contains data collected from the [MET Norway API](https://api.met.no/weatherapi/locationforecast/2.0/documentation) via a cron job twice a day (at 7 AM and 2 PM). It covers four locations in the Czechia and one in Slovakia.
 
 Each row includes time and location info, current measurements, 1-hour-ahead and 6-hour-ahead forecasts.
+
+## Dataset statistics (current version)
+
+- **Total observations:** 14,235
+- **Time period:** December 27, 2021 to December 17, 2025
+- **Weather conditions:** 21 different forecast types (clearsky, cloudy, fair, fog, various rain/sleet/snow conditions)
+
+## Locations
+
+| Latitude | Longitude | Altitude (m) | Country |
+|----------|-----------|--------------|---------|
+| 49.0854 | 16.5154 | 276 | Czechia |
+| 49.7003 | 14.8976 | 387 | Czechia |
+| 50.2888 | 12.1546 | 589 | Czechia |
+| 50.6628 | 15.678 | 964 | Czechia |
+| 49.0561 | 22.4817 | 674 | Slovakia |
 
 ## Column description
 
