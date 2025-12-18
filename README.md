@@ -20,7 +20,7 @@ Each row includes time and location info, current measurements, 1-hour-ahead and
 | 50.6628 | 15.678 | 964 | Czechia |
 | 49.0561 | 22.4817 | 674 | Slovakia |
 
-## Column description
+## Columns (27)
 
 | Column Name | Description | Data Type | Example |
 |------------|-------------|-----------|---------|
